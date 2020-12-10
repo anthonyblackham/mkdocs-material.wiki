@@ -37,11 +37,12 @@ copyright: 'Copyright &copy; 2020 Anthony Blackham'
 theme:
   name: 'material'
   language: 'en'
+  logo: 'icons/logo.svg'
 
 # Customisation
 extra:
   social:
-    - type: 'github'
+    - icon: fontawesome/brands/github-alt
       link: 'https://github.com/anthonyblackham/mkdocs-material'
 
 # Pages
