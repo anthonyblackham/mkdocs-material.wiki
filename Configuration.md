@@ -45,7 +45,7 @@ extra:
       link: 'https://github.com/anthonyblackham/mkdocs-material'
 
 # Pages
-pages:
+nav:
 - Home: index.md
 - Installation: Installation.md
 - Getting Started: Getting-Started.md
